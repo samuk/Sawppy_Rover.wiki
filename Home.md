@@ -6,3 +6,5 @@ Cyclodial on steering and drive: https://twitter.com/pat92fr/status/149280499769
 
 https://github.com/renderedSafe/ros2-swervedrive-controller unclear what this does.
 
+How do yoy get a nindami delta on this: https://www.thingiverse.com/thing:1583399
+

@@ -1,4 +1,11 @@
-Some notes on swerve
+# Some notes on delta
+
+This is how the pro's do it 3x linear actuator: https://www.igus.co.uk/product/20433?artNr=DLE-DR-0001
+
+https://www.aliexpress.com/item/32838215862.html w'bldc
+
+
+# Some notes on swerve
 
 Twist from Nano stack; nanosaur, AN117.
 

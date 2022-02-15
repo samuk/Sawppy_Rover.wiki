@@ -19,6 +19,11 @@
 - Dashing
 - Nindami
 
+#Datasets
+[1300 images of sesame/weeds](https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes)
+
+#Learning models
+[OpenCV / YLOV3](https://github.com/ravirajsinh45/Crop_and_weed_detection)
 
 #Delta notes
 Plus 3x https://www.youtube.com/watch?v=pJujo6vke9Y

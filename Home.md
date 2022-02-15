@@ -1,4 +1,4 @@
-#Open weeding Delta spec
+# Open weeding Delta spec
 
 - 6kg mass
 - 500g payload

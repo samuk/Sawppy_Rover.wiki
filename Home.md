@@ -12,8 +12,9 @@
 - 1x [Jetson Nano](https://www.jetsonhacks.com/2020/05/04/spi-on-jetson-using-jetson-io/)
 - 1x [Canbus shield](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
 - 3X [Stealth controllers](https://github.com/jkirsons/stealth-controller)
+- 3X [5010? motors](https://www.aliexpress.com/item/32517972556.html)
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
-- 4x [Benewake TOF]
+- 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
 
 #Reference software
 - Dashing

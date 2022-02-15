@@ -1,14 +1,30 @@
-# Some notes on delta
+#Open weeding Delta spec
+
+6kg mass
+500g payload
+340 mm work area
+Input voltage 24v
+
+
+# Reference hardware
+
+1X [Delta X1 dimensioned frame](https://store.deltaxrobot.com/products/delta-x-basic-kit)
+1x [Jetson Nano](https://www.jetsonhacks.com/2020/05/04/spi-on-jetson-using-jetson-io/)
+1x [Canbus shield](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
+3X [Stealth controllers](https://github.com/jkirsons/stealth-controller)
+1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
+4x [Benewake TOF]
+
+#Reference software
+Dashing
+Nindami
+
+
+#Delta notes
+Plus 3x https://www.youtube.com/watch?v=pJujo6vke9Y
 
 This is how the pro's do it 3x linear actuator: https://www.igus.co.uk/product/20433?artNr=DLE-DR-0001
-
-https://www.aliexpress.com/item/32838215862.html w'bldc
-
-2x seed Can https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/
-
-On the jetson https://www.jetsonhacks.com/2020/05/04/spi-on-jetson-using-jetson-io/
-
-Plus 3x https://www.youtube.com/watch?v=pJujo6vke9Y
+Budget linear https://www.aliexpress.com/item/32838215862.html 
 
 
 # Some notes on swerve

@@ -14,6 +14,7 @@ Develop a Delta robot module that can perform weeding when attached to a UGV. Su
 - 1x [Canbus shield](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
 - 3X [Stealth controllers](https://github.com/jkirsons/stealth-controller)
 - 3X [5010 motors](https://www.aliexpress.com/item/32517972556.html)
+- 3X [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
 - 1X [Delta X1 dimensioned frame](https://store.deltaxrobot.com/products/delta-x-basic-kit) upgraded to BLDC
@@ -22,9 +23,9 @@ Develop a Delta robot module that can perform weeding when attached to a UGV. Su
 These components need to be assembled, tested & documented.
 
 # Reference software
-- 20.04 LTS
+- Ubuntu 20.04 LTS
 - [Realtime kernel](https://orenbell.com/?p=436)
-- Dashing
+- ROS2 Dashing
 - [Nindamani weeding ROS2 stack](https://github.com/samuk/Nindamani-the-weed-removal-robot)
 - [DepthAI-ROS](https://github.com/luxonis/depthai-ros)
 
@@ -34,7 +35,7 @@ These components need to be assembled, tested & documented.
 - Adapt Nindamani for [BLDC](https://github.com/samuk/Nindamani-the-weed-removal-robot/tree/master/stepper_control)
 - Add support for TOF sensors/ height adjustment
 - Publish speed control ROS2 messages to slow down/stop UGV
-- Improve weed recognition algorithms
+- Improve weed/row recognition algorithms
 
 # Datasets
 [1300 images of sesame/weeds](https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes)

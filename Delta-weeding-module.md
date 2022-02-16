@@ -1,5 +1,10 @@
 # Concept
-Develop a Delta robot module that can perform weeding when attached to a UGV. Suitable for immature row crops, to a height of ~10cm
+Develop a Delta robot module that can perform weeding when attached to a UGV. Suitable for immature row crops, to a height of ~10cm.
+
+Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture/Nindamani-the-weed-removal-robot)
+
+  ![](https://github.com/samuk/Nindamani-the-weed-removal-robot/blob/master/demo/Nindamani-gif%202.gif?raw=true)
+
 
 # Open weeding Delta spec
 

@@ -22,8 +22,10 @@ These components need to be assembled, tested & documented.
 
 # Reference software
 - 20.04 LTS
+- [Realtime kernel](https://orenbell.com/?p=436)
 - Dashing
 - [Nindamani weeding ROS2 stack](https://github.com/samuk/Nindamani-the-weed-removal-robot)
+- [DepthAI-ROS](https://github.com/luxonis/depthai-ros)
 
 # Software Todo
 

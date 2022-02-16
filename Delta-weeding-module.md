@@ -1,5 +1,5 @@
 # Concept
-Develop a Delta robot module that can perform weeding when attached to a UGV
+Develop a Delta robot module that can perform weeding when attached to a UGV. Suitable for immature row crops, to a height of ~10cm
 
 # Open weeding Delta spec
 
@@ -17,6 +17,7 @@ Develop a Delta robot module that can perform weeding when attached to a UGV
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
 - 1X [Delta X1 dimensioned frame](https://store.deltaxrobot.com/products/delta-x-basic-kit) upgraded to BLDC
+- 1X  Weed clearing actuator, using vertical rotation - To be validated
 
 These components need to be assembled, tested & documented.
 

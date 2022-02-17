@@ -13,17 +13,21 @@ Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture
 - 340 mm work area
 - Input voltage 24v
 
-# Reference hardware
+# Reference Hardware
+- 1x [open frame ](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
+- Aluminum threaded bar arms
+- 3X [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
+- 1X  Weed clearing actuator, using vertical rotation - To be validated
+
+
+# Reference Electronics
 
 - 1x [Jetson Nano or better](https://www.jetsonhacks.com/2020/05/04/spi-on-jetson-using-jetson-io/)
 - 1x [Canbus shield](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
 - 3X [Stealth controllers](https://github.com/jkirsons/stealth-controller)
 - 3X [5010 motors](https://www.aliexpress.com/item/32517972556.html)
-- 3X [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
-- 1X [Delta X1 size](https://store.deltaxrobot.com/products/delta-x-basic-kit) [open frame](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) upgraded to BLDC
-- 1X  Weed clearing actuator, using vertical rotation - To be validated
 
 These components need to be assembled, tested & documented.
 
@@ -50,9 +54,14 @@ These components need to be assembled, tested & documented.
 
 # Delta notes
 
+[Inverse Kinematics](https://github.com/giridharanponnuvel/Delta-Robot-Inverse-Kinematics)
+
 This is how the pro's do it 3x linear actuator: https://www.igus.co.uk/product/20433?artNr=DLE-DR-0001
 
 Budget linear actuator https://www.aliexpress.com/item/32838215862.html 
+
+[Delta X1](https://store.deltaxrobot.com/products/delta-x-basic-kit) 
+
 
 
 

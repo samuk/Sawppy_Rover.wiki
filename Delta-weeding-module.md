@@ -26,7 +26,7 @@ This is the approximate style of Delta
 - 3X [Linear actuators](https://www.aliexpress.com/item/32838215862.html)
 - 1X  Weed clearing actuator, using vertical rotation - To be validated
 
-Centre hub
+Centrehub.stl
 ![](https://github.com/samuk/Sawppy_Rover/blob/main/modifications/Ag/centre.png?raw=true)
 
 # Reference Electronics
@@ -37,6 +37,9 @@ Centre hub
 - 3X [5010 motors](https://www.aliexpress.com/item/32517972556.html)
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
+
+Or do we start with 
+- 3X [IP65 Nema23 steppers](https://www.omc-stepperonline.com/waterproof-stepper-motor/p-series-ip65-waterproof-nema-24-closed-loop-stepper-motor-3nm-424-92oz-in-with-encoder-1000ppr-4000cpr.html) and do BLDC later?
 
 These components need to be assembled, tested & documented.
 

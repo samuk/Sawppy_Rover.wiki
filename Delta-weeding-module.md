@@ -14,13 +14,19 @@ Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture
 - +/- 15cm work height
 - Input voltage 24v
 
+This is the approximate style of Delta
 ![](https://raw.githubusercontent.com/samuk/Sawppy_Rover/e5f680594240ed2d8a4927f3c0a8c97fe7f28924/modifications/Ag/photos/delta.png)
 
 # Reference Hardware
-- 3X [Aluminum threaded bar arms ](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
+- 3x [3d print corners](https://openbuilds.com/builds/m3delta.1022/) for triangle
+- 3x [20x40? aluminium extrusion](https://openbuildspartstore.com/v-slot-20x40-linear-rail/) for 'triangle'
+- 1x 3d print centre hub
+- 3X [Aluminum threaded bar/ carbon fiber arms](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
 - 3X [Linear actuators](https://www.aliexpress.com/item/32838215862.html)
 - 1X  Weed clearing actuator, using vertical rotation - To be validated
 
+Centre hub
+![](https://github.com/samuk/Sawppy_Rover/blob/main/modifications/Ag/centre.png?raw=true)
 
 # Reference Electronics
 
@@ -63,6 +69,9 @@ These components need to be assembled, tested & documented.
 [Delta X1](https://store.deltaxrobot.com/products/delta-x-basic-kit) 
 
 [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
+
+![https://openbuilds.com/builds/m3delta.1022/](https://openbuilds.com/attachments/20140724_222827-jpg.3669/)
+
 
 
 

@@ -8,10 +8,13 @@ Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture
 
 # Open weeding Delta spec
 
-- 6kg mass
-- 500g payload
+- ~6kg mass
+- ~500g payload
 - 340 mm work area
+- +/- 15cm work height
 - Input voltage 24v
+
+![](https://raw.githubusercontent.com/samuk/Sawppy_Rover/e5f680594240ed2d8a4927f3c0a8c97fe7f28924/modifications/Ag/photos/delta.png)
 
 # Reference Hardware
 - 3X [Aluminum threaded bar arms ](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 

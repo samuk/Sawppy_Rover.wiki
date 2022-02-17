@@ -18,9 +18,10 @@ This is the approximate style of Delta
 ![](https://raw.githubusercontent.com/samuk/Sawppy_Rover/e5f680594240ed2d8a4927f3c0a8c97fe7f28924/modifications/Ag/photos/delta.png)
 
 # Reference Hardware
-- 3x [3d print corners](https://openbuilds.com/builds/m3delta.1022/) for triangle
+- 3x [3d print corners](https://openbuilds.com/builds/m3delta.1022/) for triangle - Todo
+- 1x 3d print centre hub - Todo
+- 1x 3d print centre actuator - Tofind
 - 3x [20x40? aluminium extrusion](https://openbuildspartstore.com/v-slot-20x40-linear-rail/) for 'triangle'
-- 1x 3d print centre hub
 - 3X [Aluminum threaded bar/ carbon fiber arms](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
 - 3X [Linear actuators](https://www.aliexpress.com/item/32838215862.html)
 - 1X  Weed clearing actuator, using vertical rotation - To be validated

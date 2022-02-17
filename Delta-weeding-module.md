@@ -22,7 +22,7 @@ Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture
 - 3X [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
 - 1x [Luxonis Oak D](https://shop.luxonis.com/products/1098obcenclosure)
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
-- 1X [Delta X1 dimensioned frame](https://store.deltaxrobot.com/products/delta-x-basic-kit) upgraded to BLDC
+- 1X [Delta X1 size](https://store.deltaxrobot.com/products/delta-x-basic-kit) [open frame](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) upgraded to BLDC
 - 1X  Weed clearing actuator, using vertical rotation - To be validated
 
 These components need to be assembled, tested & documented.

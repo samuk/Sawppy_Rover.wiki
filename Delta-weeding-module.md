@@ -39,7 +39,10 @@ Centrehub.stl
 - 3x [Benewake TOF](https://www.aliexpress.com/item/32958364902.html)
 
 Or do we start with 
-- 3X [IP65 Nema23 steppers](https://www.omc-stepperonline.com/waterproof-stepper-motor/p-series-ip65-waterproof-nema-24-closed-loop-stepper-motor-3nm-424-92oz-in-with-encoder-1000ppr-4000cpr.html) and do BLDC later?
+- 3X [IP65 Nema23 steppers](https://www.omc-stepperonline.com/waterproof-stepper-motor/p-series-ip65-waterproof-nema-24-closed-loop-stepper-motor-3nm-424-92oz-in-with-encoder-1000ppr-4000cpr.html) 
+- 3X [Stepper drivers](https://www.aliexpress.com/item/32714985325.html)
+and do BLDC later?
+
 
 These components need to be assembled, tested & documented.
 

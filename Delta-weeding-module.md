@@ -14,9 +14,8 @@ Iterating on the [Nindamini proof of concept](https://github.com/AutoRoboCulture
 - Input voltage 24v
 
 # Reference Hardware
-- 1x [open frame ](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
-- Aluminum threaded bar arms
-- 3X [TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
+- 3X [Aluminum threaded bar arms ](https://www.tunmaker.tn/2018/06/19/delta-robot-project/) 
+- 3X [Linear actuators](https://www.aliexpress.com/item/32838215862.html)
 - 1X  Weed clearing actuator, using vertical rotation - To be validated
 
 
@@ -56,11 +55,12 @@ These components need to be assembled, tested & documented.
 
 [Inverse Kinematics](https://github.com/giridharanponnuvel/Delta-Robot-Inverse-Kinematics)
 
-This is how the pro's do it 3x linear actuator: https://www.igus.co.uk/product/20433?artNr=DLE-DR-0001
-
-Budget linear actuator https://www.aliexpress.com/item/32838215862.html 
+[Commercial Igus with 3x linear actuator](https://www.igus.co.uk/product/20433?artNr=DLE-DR-0001)
 
 [Delta X1](https://store.deltaxrobot.com/products/delta-x-basic-kit) 
+
+[TlAlexander planetary gear](https://github.com/tlalexander/brushless_robot_arm#readme)
+
 
 
 
